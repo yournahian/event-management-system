@@ -116,6 +116,6 @@ if (isset($_SESSION['user_id']) && $_SESSION['role'] === 'participant') {
         <?php endif; ?>
     </div>
 </div>
-
+<script src="assets/script.js"></script>
 </body>
 </html>

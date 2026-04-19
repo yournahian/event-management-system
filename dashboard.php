@@ -103,6 +103,6 @@ $events_result = $conn->query("SELECT * FROM events WHERE organizer_id = $organi
         </ul>
     </div>
 </div>
-
+<script src="assets/script.js"></script>
 </body>
 </html>

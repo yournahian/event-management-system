@@ -93,6 +93,6 @@ $attendees_result = $attendees_stmt->get_result();
         <p style="color: #777; font-style: italic;">No participants have registered for this event yet.</p>
     <?php endif; ?>
 </div>
-
+<script src="assets/script.js"></script>
 </body>
 </html>

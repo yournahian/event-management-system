@@ -59,6 +59,6 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     </form>
     <p>Already have an account? <a href="login.php">Login here</a>.</p>
 </div>
-
+<script src="assets/script.js"></script>
 </body>
 </html>
